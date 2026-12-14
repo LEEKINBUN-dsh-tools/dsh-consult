@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "会诊室",
+    "description": "计划交付前 / 执行卡住时，向只读的 gpt-6.2-sol 咨询；带用户批准的任务书与对照表。",
+    "detail": "README.zh.md"
+  }
+}

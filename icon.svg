@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="Consult room">
+  <rect width="256" height="256" rx="56" fill="#0f172a"/>
+  <path d="M60 58h136a18 18 0 0 1 18 18v68a18 18 0 0 1-18 18h-60l-30 30v-30H60a18 18 0 0 1-18-18V76a18 18 0 0 1 18-18z" fill="#f8fafc"/>
+  <circle cx="92" cy="110" r="9" fill="#0f172a"/>
+  <circle cx="128" cy="110" r="9" fill="#0f172a"/>
+  <circle cx="164" cy="110" r="9" fill="#0f172a"/>
+  <path d="M84 168h88" stroke="#38bdf8" stroke-width="10" stroke-linecap="round"/>
+</svg>

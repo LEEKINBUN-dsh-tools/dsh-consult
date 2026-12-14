@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Consult room",
+    "description": "Consult the read-only gpt-6.2-sol before delivering a plan or when stuck; the brief is approved by the user and traced into the plan.",
+    "detail": "README.md"
+  }
+}

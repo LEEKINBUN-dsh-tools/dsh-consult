@@ -1,0 +1,12 @@
+{
+  "name": "dsh-consult",
+  "description": "会诊室：计划交付前或执行卡住时，向只读的外部模型 gpt-6.2-sol 咨询；带用户批准的任务书、对照表与会话页签。",
+  "version": "0.1.0",
+  "entry": {
+    "name": "dsh-consult",
+    "inject": ["tools", "webServer", "systemPrompt"]
+  },
+  "client": {
+    "platform": "web"
+  }
+}
